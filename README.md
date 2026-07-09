@@ -1,8 +1,8 @@
 # Banking-Analysis
 
-# 🏦 Banking Dashboard - Power BI Project
+# Banking Dashboard - Power BI Project
 
-## 📌 Project Overview
+##  Project Overview
 
 The **Banking Dashboard** is an interactive Power BI dashboard designed to analyze banking operations, customer behavior, loan performance, and deposit trends. The dashboard provides meaningful insights through visualizations that help understand customer demographics, financial performance, and banking KPIs.
 
@@ -10,7 +10,7 @@ This project demonstrates skills in **Power BI, Data Cleaning, Data Modeling, DA
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Analyze customer and banking data effectively.
 - Monitor loan and deposit performance.
@@ -20,7 +20,7 @@ This project demonstrates skills in **Power BI, Data Cleaning, Data Modeling, DA
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - **Power BI**
 - **Microsoft Excel / CSV Dataset**
@@ -30,9 +30,9 @@ This project demonstrates skills in **Power BI, Data Cleaning, Data Modeling, DA
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
-### 1️⃣ Summary Dashboard
+### 1️ Summary Dashboard
 Provides a quick overview of the bank's performance including:
 
 - Total Customers
@@ -44,7 +44,7 @@ Provides a quick overview of the bank's performance including:
 
 ---
 
-### 2️⃣ Loan Analysis
+### 2️ Loan Analysis
 
 Analyze loan-related information such as:
 
@@ -57,7 +57,7 @@ Analyze loan-related information such as:
 
 ---
 
-### 3️⃣ Deposit Analysis
+### 3️ Deposit Analysis
 
 Provides insights into customer deposits.
 
@@ -71,7 +71,7 @@ Highlights include:
 
 ---
 
-### 4️⃣ Customer Analysis
+### 4️ Customer Analysis
 
 Understand customer demographics using:
 
@@ -84,17 +84,17 @@ Understand customer demographics using:
 
 ---
 
-## 📈 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 The dashboard tracks important banking metrics including:
 
-- 👥 Total Customers
-- 💰 Total Deposits
-- 💳 Total Loans
-- 📊 Average Account Balance
-- 📈 Loan-to-Deposit Ratio
-- 📅 Monthly Growth
-- 🏦 Customer Segmentation
+-  Total Customers
+-  Total Deposits
+-  Total Loans
+-  Average Account Balance
+-  Loan-to-Deposit Ratio
+-  Monthly Growth
+-  Customer Segmentation
 
 ---
 
@@ -117,7 +117,7 @@ Banking-Dashboard/
 
 ---
 
-## 📷 Dashboard Preview
+##  Dashboard Preview
 
 > Add screenshots of your dashboard here.
 
@@ -134,12 +134,13 @@ Images/
 Then display them using:
 
 ```markdown
-![Dashboard](Images/Dashboard1.png)
+<img width="1305" height="732" alt="page2_loan_analysis" src="https://github.com/user-attachments/assets/a7c279ea-6dc2-4a13-a973-6d3c52007ce4" />
+
 ```
 
 ---
 
-## ✨ Key Insights
+##  Key Insights
 
 - Loan distribution across different customer categories.
 - Deposit trends over time.
@@ -150,7 +151,7 @@ Then display them using:
 
 ---
 
-## 📚 Skills Demonstrated
+## Skills Demonstrated
 
 - Data Cleaning
 - Data Transformation
@@ -163,7 +164,7 @@ Then display them using:
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Real-time database connectivity.
 - Predictive analytics using Machine Learning.
@@ -174,7 +175,7 @@ Then display them using:
 
 ---
 
-## 📌 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained hands-on experience in:
 
@@ -187,7 +188,7 @@ Through this project, I gained hands-on experience in:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Ravikant Kumar**
 
