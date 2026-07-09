@@ -125,8 +125,10 @@ Example:
 
 ```
 Images/
-    Dashboard1.png
-    Dashboard2.png
+    <img width="1304" height="732" alt="page1_home" src="https://github.com/user-attachments/assets/e7a5f15d-2ac3-48fd-b976-d69386a4af4d" />
+
+    <img width="1306" height="735" alt="page4_summary" src="https://github.com/user-attachments/assets/22ca6704-cc15-4853-af95-cc077a6fc607" />
+
 ```
 
 Then display them using:
@@ -189,9 +191,7 @@ Through this project, I gained hands-on experience in:
 
 **Ravikant Kumar**
 
-LinkedIn: *(Add your profile link)*
-
-GitHub: *(Add your GitHub profile link)*
+LinkedIn: *(www.linkedin.com/in/ravikant-kumar-8bb78b28b)*
 
 ---
 
