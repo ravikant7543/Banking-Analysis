@@ -124,8 +124,8 @@ Banking-Dashboard/
 Example:
 
 ```
-Images/
-    <img width="1304" height="732" alt="page1_home" src="https://github.com/user-attachments/assets/e7a5f15d-2ac3-48fd-b976-d69386a4af4d" />
+    <img width="1304" height="732" alt="page1_home" src="https://github.com/user-attachments/assets/7189c3e5-4e8f-4f77-9ef3-fb1379f63271" />
+
 
     <img width="1306" height="735" alt="page4_summary" src="https://github.com/user-attachments/assets/22ca6704-cc15-4853-af95-cc077a6fc607" />
 
